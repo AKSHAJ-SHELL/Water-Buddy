@@ -1,0 +1,12 @@
+{
+  "coefficients": {
+    "intercept": 140.0,
+    "coef_et0": 780.0,
+    "coef_temp": 2.2,
+    "coef_rain": -280.0
+  },
+  "metrics": {
+    "mae": 23.771,
+    "mape": 5.243
+  }
+}

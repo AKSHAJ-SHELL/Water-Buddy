@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Garden Grower",
+    "slug": "garden-grower",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": ["ios", "android", "web"]
+  }
+}

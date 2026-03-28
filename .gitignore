@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.venv312/
+.venv/
+node_modules/
+.expo/
+dist/
+*.db
+.env
+.env
+.venv312
+.venv
+.env.example
+NextSteps.md
+

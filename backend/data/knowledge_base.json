@@ -1,0 +1,50 @@
+{
+  "chunks": [
+    {
+      "source_id": "uc-anr-tomato",
+      "title": "UC ANR Tomato Care",
+      "url": "https://example.org/uc-anr-tomato",
+      "chunk_id": "uc-anr-tomato-1",
+      "text": "Tomatoes in Bay Area gardens benefit from deep, infrequent watering. Check soil moisture before irrigating and reduce watering on rainy days.",
+      "tokens": [
+        "and",
+        "area",
+        "bay",
+        "before",
+        "benefit",
+        "check",
+        "days",
+        "deep",
+        "from",
+        "gardens",
+        "infrequent",
+        "irrigating",
+        "moisture",
+        "rainy",
+        "reduce",
+        "soil",
+        "tomatoes",
+        "watering"
+      ]
+    },
+    {
+      "source_id": "uc-anr-file",
+      "title": "UC ANR File",
+      "url": "https://example.org/uc-anr-file",
+      "chunk_id": "uc-anr-file-1",
+      "text": "Water deeply and less frequently. Avoid watering before expected rain.",
+      "tokens": [
+        "and",
+        "avoid",
+        "before",
+        "deeply",
+        "expected",
+        "frequently",
+        "less",
+        "rain",
+        "water",
+        "watering"
+      ]
+    }
+  ]
+}
